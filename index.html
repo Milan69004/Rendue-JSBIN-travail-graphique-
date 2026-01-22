@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MONTAGNES TEMPORELLES 2026 !</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>MONTAGNES TEMPORELLES<br>2026 !</h1>
+  </header>
+
+  <main class="wrap">
+
+    
+    <section class="chartPanel">
+      <div class="chartFrame" id="chartFrame">
+        <canvas id="chartCanvas" aria-label="Graphique montagnes animé"></canvas>
+      </div>
+    </section>
+
+   
+    <section class="statsPanel">
+      <h2 class="statsTitle">Données par pays</h2>
+
+      <div class="countryGrid" id="countryGrid"></div>
+
+      <div class="instructionsBox">
+        <div class="instructionsTitle">Instructions</div>
+        <p class="instructionsText" id="instructionsText">
+          Survole un pays : la neige apparaît sous son point et le pays est mis en avant.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
